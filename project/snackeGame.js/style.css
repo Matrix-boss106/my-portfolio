@@ -1,0 +1,129 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  min-height: 100vh;
+  background-image: url("snake background.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: #000;
+  color: #eee;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* UI container */
+.gameui {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  gap: 2rem;
+  background: rgba(0, 0, 0, 0.4);
+  border-radius: 16px;
+  box-shadow: 0 0 30px rgba(255, 0, 200, 0.3);
+  backdrop-filter: blur(8px);
+}
+
+/* Title */
+h2 {
+  color: #ff00aa;
+  text-align: center;
+  font-size: 2.5rem;
+  text-shadow: 0 0 10px #ff00aa, 0 0 20px #a000ff;
+}
+
+/* Score / High Score / Moves */
+.status {
+  display: flex;
+  justify-content: space-around;
+  gap: 2rem;
+  color: #0ff;
+  font-size: 1.2rem;
+  text-shadow: 0 0 8px #0ff, 0 0 15px #0099ff;
+}
+
+/* Game Canvas */
+#gameCanvas {
+  background: rgba(20, 20, 30, 0.85);
+  height: 25rem;
+  width: 60%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+  border: 3px solid #ff00aa;
+  border-radius: 12px;
+  box-shadow: 0 0 25px rgba(255, 0, 200, 0.6);
+}
+
+/* Game Board */
+.gameBoard {
+  background: radial-gradient(circle at center, #111 0%, #000 100%);
+  overflow: hidden;
+  border: 1px solid #333;
+  width: 90%;
+  height: 90%;
+  position: relative;
+}
+
+/* Snake body */
+.snake {
+  width: 20px;
+  height: 20px;
+  position: absolute;
+  border-radius: 4px;
+  background: linear-gradient(135deg, #9b00ff, #ff0077);
+  animation: snakeGlow 1.5s infinite alternate;
+}
+
+/* Snake head */
+.snake.head {
+  background: linear-gradient(135deg, #ff0077, #ff33cc);
+  animation: snakeHeadGlow 1.2s infinite alternate;
+}
+
+/* Food */
+.food {
+  background: #ff3333;
+  box-shadow: 0 0 10px #ff0000, 0 0 20px #ff3333;
+  width: 20px;
+  height: 20px;
+  position: absolute;
+  border-radius: 4px;
+  animation: foodPulse 1.2s infinite alternate;
+}
+
+/* Animations */
+@keyframes snakeGlow {
+  0% {
+    box-shadow: 0 0 5px #ff00ff, 0 0 10px #7700ff, 0 0 20px #ff00aa;
+    transform: scale(1);
+  }
+  50% {
+    box-shadow: 0 0 15px #ff00ff, 0 0 30px #a000ff, 0 0 40px #ff33cc;
+    transform: scale(1.05);
+  }
+  100% {
+    box-shadow: 0 0 8px #ff00ff, 0 0 18px #7700ff, 0 0 25px #ff00aa;
+    transform: scale(1);
+  }
+}
+
+@keyframes snakeHeadGlow {
+  0% { box-shadow: 0 0 10px #ff0099, 0 0 25px #ff33cc; }
+  100% { box-shadow: 0 0 25px #ff33cc, 0 0 45px #ff66ff; }
+}
+
+@keyframes foodPulse {
+  0% { box-shadow: 0 0 10px #ff0000, 0 0 20px #ff3333; transform: scale(1); }
+  100% { box-shadow: 0 0 20px #ff5555, 0 0 35px #ff2222; transform: scale(1.1); }
+}

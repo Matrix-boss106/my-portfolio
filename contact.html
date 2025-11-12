@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mohitgosai/contact</title>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+    <header>
+        <nav id="topbar">
+            <div class="logo">
+                <h1>Contect Mohit</h1>
+            </div>
+            <div class="left">
+                <div class="theme">
+                    <!-- Large screens: show label + input -->
+                    <label for="bgtheme" class="bg-label">
+                        Background
+                        <input type="color" id="bgtheme" oninput="colorSelector(this)">
+                    </label>
+
+                    <!-- Small screen icon (hidden on large screens) -->
+                    <label for="bgtheme" class="bg-icon">
+                        <iconify-icon icon="mdi:palette" width="28"></iconify-icon>
+                    </label>
+
+                    <button id="resetTheme" title="Reset Theme">
+                        <iconify-icon icon="mdi:restore"></iconify-icon>
+                    </button>
+                    <button class="manubtn">
+                        <abbr title="sidebar">
+                            <iconify-icon icon="mdi:menu" width="25"></iconify-icon>
+                        </abbr>
+                    </button>
+                </div>
+
+            </div>
+        </nav>
+        <nav id="sidebar">
+            <div class="logo">
+                <h1>Contact Mohit</h1>
+                <button class="closebtn"><iconify-icon icon="mdi:close" width="25"></iconify-icon></button>
+            </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="project.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <!-- ===== CONTACT FORM ===== -->
+        <section class="askForHelp">
+            <div class="askForm">
+                <form id="contactForm">
+                    <h2>Ask Me</h2>
+
+                    <label for="Username">Username:</label>
+                    <input type="text" id="Username" placeholder="Enter your name" required>
+
+                    <label for="purpose">Purpose:</label>
+                    <select id="purpose" required>
+                        <option value="" disabled selected>Select your purpose</option>
+                        <option value="hire">Hire Me</option>
+                        <option value="website">Build a Website</option>
+                        <option value="backend">Manage Your Backend</option>
+                        <option value="design">Design</option>
+                        <option value="hosting">Hosting</option>
+                    </select>
+
+                    <label for="desc">Description:</label>
+                    <textarea id="desc" rows="5" placeholder="Describe what you want me to do for you."
+                        required></textarea>
+
+                    <button type="submit" id="userRequest">Submit</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- ===== COMMENTS & FEEDBACK SECTION ===== -->
+        <section class="feedback">
+            <div class="feedbackContainer">
+                <h2>Comments & Feedback</h2>
+
+                <!-- Feedback Form -->
+                <form id="feedbackForm">
+                    <label for="userName">Your Name:</label>
+                    <input type="text" id="userName" placeholder="Enter your name" required>
+
+                    <label for="userComment">Your Feedback:</label>
+                    <textarea id="userComment" rows="4" placeholder="Share your thoughts..." required></textarea>
+
+                    <button type="submit" id="postComment">Post Comment</button>
+                </form>
+
+                <!-- Display Comments Here -->
+                <div id="commentsList" class="commentsList">
+                    <h3>What others say:</h3>
+                    <ul id="commentList"></ul> <!--  Added id for JS access -->
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="link">
+            <a href="">Home</a>
+            <a href="">Projects</a>
+            <a href="">contacts</a>
+        </div>
+        <div class="contacts">
+            <a href="https://linkedin.com/yourprofile" style="color: #0077B5;">
+                <iconify-icon icon="mdi:linkedin" style="font-size: 24px;"></iconify-icon>
+            </a>
+            <a href="https://instagram.com/yourprofile" style="color: #0077B5;">
+                <iconify-icon icon="mdi:instagram" style="font-size: 24px;"></iconify-icon>
+            </a>
+            <a href="https://gmail.com/yourprofile" style="color: #0077B5;">
+                <iconify-icon icon="mdi:gmail" style="font-size: 24px;"></iconify-icon>
+            </a>
+            <a href="https://gmail.com/yourprofile" style="color: #0077B5;">
+                <iconify-icon icon="mdi:contacts" style="font-size: 24px;"></iconify-icon>
+            </a>
+        </div>
+        <div class="appreatiation">
+            <h3>Thank you so much sharing your precious time with.</h3>
+        </div>
+        <div class="theend">
+            <p>© All copy rights are reserved <a href="">terms & conditions</a></p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

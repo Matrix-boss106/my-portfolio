@@ -1,0 +1,53 @@
+{
+  "skills": [
+    {
+      "name": "HTML",
+      "icon": "icons/html.png",
+      "level": "Advanced",
+      "category": "Frontend",
+      "description": "HTML provides the structure of web pages using semantic tags that help browsers and developers interpret content correctly."
+    },
+    {
+      "name": "CSS",
+      "icon": "icons/css-3.png",
+      "level": "Advanced",
+      "category": "Frontend",
+      "description": "CSS is used to style and layout web pages — it defines colors, spacing, fonts, and animations to create visually appealing interfaces."
+    },
+    {
+      "name": "JavaScript",
+      "icon": "icons/js.png",
+      "level": "Intermediate",
+      "category": "Frontend",
+      "description": "JavaScript adds interactivity to websites — from dynamic content to complex app logic and UI behavior."
+    },
+    {
+      "name": "React",
+      "icon": "icons/react.png",
+      "level": "Intermediate",
+      "category": "Frontend",
+      "description": "React is a JavaScript library for building modern, component-based user interfaces efficiently."
+    },
+    {
+      "name": "Node.js",
+      "icon": "icons/nodejs.png",
+      "level": "Intermediate",
+      "category": "Backend",
+      "description": "Node.js enables JavaScript to run on the server, allowing developers to build scalable backend APIs and applications."
+    },
+    {
+      "name": "MongoDB",
+      "icon": "icons/data-server.png",
+      "level": "Beginner",
+      "category": "Database",
+      "description": "MongoDB is a NoSQL database that stores data in flexible, JSON-like documents, ideal for rapid development."
+    },
+    {
+      "name": "JSON",
+      "icon": "icons/json.png",
+      "level": "Beginner",
+      "category": "Backend",
+      "description": "JSON is a lightweight data-interchange format that is easy for humans to read and write and for machines to parse and generate."
+    }
+  ]
+}

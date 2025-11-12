@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio Website</title>
+    <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+    <link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+    <header>
+        <nav id="topbar">
+            <div class="logo">
+                <h1>Mohit Gosai</h1>
+            </div>
+            <div class="left">
+                <div class="theme">
+                    <!-- Large screens: show label + input -->
+                    <label for="bgtheme" class="bg-label">
+                        Background
+                        <input type="color" id="bgtheme" oninput="colorSelector(this)">
+                    </label>
+
+                    <!-- Small screen icon (hidden on large screens) -->
+                    <label for="bgtheme" class="bg-icon">
+                        <abbr title="Change Background Theme">
+                        <iconify-icon icon="mdi:palette" width="28"></iconify-icon></abbr>
+                    </label>
+
+                    <button id="resetTheme" title="Reset Theme">
+                        <abbr title="Reset Theme">
+                        <iconify-icon icon="mdi:restore"></iconify-icon>
+                        </abbr>
+                    </button>
+                    <button class="manubtn">
+                        <abbr title="sidebar">
+                            <iconify-icon icon="mdi:menu" width="25"></iconify-icon>
+                        </abbr>
+                    </button>
+                </div>
+
+            </div>
+        </nav>
+        <nav id="sidebar">
+            <div class="logo">
+                <h1>Mohit Gosai</h1>
+                <button class="closebtn"><iconify-icon icon="mdi:close" width="25"></iconify-icon></button>
+            </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="project.html">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="heroSection">
+            <div class="profile">
+                <p class="greating">Hello! Everyone, I am Mohit Gosai</p>
+                <h1>Full Stack Web Developer</h1>
+                <p>Ever since I get to Know About Programming and web Development, it keeps me mesmerized Everytime
+                    learn something new about it. I am very greatful for you to spend your precious time on my
+                    Portpholio. I hope this page meets your needs.</p>
+                <div class="contacts">
+                    <a href="https://linkedin.com/yourprofile" style="color: #0077B5;">
+                        <iconify-icon icon="mdi:linkedin" style="font-size: 24px;"></iconify-icon>
+                    </a>
+                    <a href="https://instagram.com/yourprofile" style="color: #0077B5;">
+                        <iconify-icon icon="mdi:instagram" style="font-size: 24px;"></iconify-icon>
+                    </a>
+                    <a href="https://gmail.com/yourprofile" style="color: #0077B5;">
+                        <iconify-icon icon="mdi:gmail" style="font-size: 24px;"></iconify-icon>
+                    </a>
+                    <a href="https://gmail.com/yourprofile" style="color: #0077B5;">
+                        <iconify-icon icon="mdi:contacts" style="font-size: 24px;"></iconify-icon>
+                    </a>
+                </div>
+            </div>
+            <div class="picture">
+                <img src="background.png" alt="profile picture" style="background-color:transparent;">
+            </div>
+        </section>
+
+        <section class="about">
+            <div class="aboutContainer">
+                <h2>About Me</h2>
+
+                <div class="aboutSection">
+                    <h3>Introduction</h3>
+                    <p>
+                        I’m a passionate web developer who loves turning creative ideas into interactive digital
+                        experiences.
+                        With a strong focus on clean design and performance, I enjoy building projects that are both
+                        visually appealing and technically sound. My journey started with curiosity about how websites
+                        work,
+                        and over time, it turned into a deep enthusiasm for crafting smooth, responsive, and dynamic web
+                        apps.
+                    </p>
+                </div>
+
+                <div class="aboutSection">
+                    <h3>Qualification</h3>
+                    <p>
+                        I hold a background in computer science and have hands-on experience with technologies like
+                        <strong>HTML</strong>, <strong>CSS</strong>, <strong>JavaScript</strong>, and modern frameworks
+                        such as <strong>React</strong> and <strong>Node.js</strong>. Through both academic and personal
+                        projects,
+                        I’ve learned to combine logic, design, and creativity to build complete web solutions.
+                    </p>
+                </div>
+
+                <div class="aboutSection">
+                    <h3>Interest</h3>
+                    <p>
+                        I’m deeply interested in UI/UX design, front-end performance optimization, and modern JavaScript
+                        ecosystems.
+                        I also love experimenting with color themes, animations, and accessibility — making sure users
+                        enjoy a smooth,
+                        inclusive experience no matter what device they use.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <section class="skills">
+            <h3>My Skills</h3>
+            <div id="card-container" class="card-container"></div>
+<!-- //333333333333333333333333333333333333333333333333333 -->
+            <!-- Native dialog element -->
+            <dialog id="skill-dialog" class="skill-dialog">
+                <div class="dialog-content">
+                    <button id="close-dialog" class="close-btn">&times;</button>
+                    <img id="dialog-icon" alt="">
+                    <h2 id="dialog-name"></h2>
+                    <p id="dialog-skill"></p>
+                    <p id="dialog-category"></p>
+                    <p id="dialog-description"></p>
+                </div>
+            </dialog>
+       <!-- 333333333333333333333333333333333333333333333333333333 -->
+        </section>
+
+
+    </main>
+    <footer>
+        <div class="link">
+            <a href="">Home</a>
+            <a href="">Projects</a>
+            <a href="">contacts</a>
+        </div>
+        <div class="contacts">
+            <a href="https://linkedin.com/yourprofile" style="color: #0077B5;">
+                <iconify-icon icon="mdi:linkedin" style="font-size: 24px;"></iconify-icon>
+            </a>
+            <a href="https://instagram.com/yourprofile" style="color: #0077B5;">
+                <iconify-icon icon="mdi:instagram" style="font-size: 24px;"></iconify-icon>
+            </a>
+            <a href="mohitgosai621@gmail.com" style="color: #0077B5;">
+                <iconify-icon icon="mdi:gmail" style="font-size: 24px;"></iconify-icon>
+            </a>
+            <a href="https://gmail.com/yourprofile" style="color: #0077B5;">
+                <iconify-icon icon="mdi:contacts" style="font-size: 24px;"></iconify-icon>
+            </a>
+        </div>
+        <div class="appreatiation">
+            <h3>Thank you so much sharing your precious time with.</h3>
+        </div>
+        <div class="theend">
+            <p>© All copy rights are reserved <a href="">terms & conditions</a></p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
